@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--conectando css e o js-->
+    <link rel="stylesheet" href="/static/styles.css">
+    <script src="/static/app.js" defer></script>
+    <title>Document</title>
+</head>
+<body>
+    <div class="containerGeral">
+    <h1>Meu Site</h1>
+    <button id="abrirButton" class="abrirModal">Modal</button>
+    <div id="modalOverlay" class="containerModal">
+    <div id="myModal" class="modal">
+        <h1>Requisição</h1>
+        <form action="/api" method="POST">
+            <label for="name">Nome:</label>
+            <input type="text" id="name" name="name" required>
+            <br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <br>
+            <button id="submitBtn" type="submit">Enviar</button>
+            <br>
+            <button id="closeModal" class="fecharModal">Fechar</button>
+        </form>
+
+
+            </div>
+        </div>
+    </div>
+</body>
+</html>
